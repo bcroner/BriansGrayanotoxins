@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgtx_core.a CMakeFiles/gtx_core.dir/src/ToxinModel.cpp.o
+/usr/bin/ranlib libgtx_core.a

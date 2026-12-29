@@ -1,0 +1,4 @@
+/Users/briancroner/Documents/GitHub/BriansGrayanotoxins/build/CMakeFiles/gtx_core.dir
+/Users/briancroner/Documents/GitHub/BriansGrayanotoxins/build/CMakeFiles/gtx_sim.dir
+/Users/briancroner/Documents/GitHub/BriansGrayanotoxins/build/CMakeFiles/edit_cache.dir
+/Users/briancroner/Documents/GitHub/BriansGrayanotoxins/build/CMakeFiles/rebuild_cache.dir
